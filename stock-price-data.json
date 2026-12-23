@@ -1,98 +1,98 @@
 {
   "schemaVersion": 1,
-  "startedAt": "2026-12-22T07:42:13.945Z",
-  "updatedAt": "2026-12-22T07:42:52.330Z",
-  "tetherUsd": 0.999276,
+  "startedAt": "2026-12-23T07:31:15.711Z",
+  "updatedAt": "2026-12-23T07:31:53.924Z",
+  "tetherUsd": 0.999042,
   "source": "DEX Screener deepest direct route pool",
   "tetherSource": "https://api.coingecko.com/api/v3/simple/price?ids=tether,ethereum,binancecoin,solana,hyperliquid,aster-2,myx-finance&vs_currencies=usd&include_last_updated_at=true",
   "quotes": {
     "flap-spcxb": {
       "symbol": "SPCXB",
       "address": "0xbe9d156892e55e7154bcd3cb0fea677f9d3103e1",
-      "priceUsd": 152.32,
-      "priceUsdt": 152.3276,
+      "priceUsd": 152.021,
+      "priceUsdt": 152.02135,
       "pairAddress": "0x977DaFFC095b33872E2741c19568925015C35b4d",
-      "liquidityUsd": 1166085.08,
+      "liquidityUsd": 1231008.07,
       "url": "https://dexscreener.com/bsc/0x977daffc095b33872e2741c19568925015c35b4d",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:14.339Z"
+      "fetchedAt": "2026-12-23T07:31:15.887Z"
     },
     "flap-skhyb": {
       "symbol": "SKHYB",
       "address": "0xca750ef65f295bbecd685abf54e82caf297bdb61",
-      "priceUsd": 126.32,
-      "priceUsdt": 126.3255,
+      "priceUsd": 126.58,
+      "priceUsdt": 126.5883,
       "pairAddress": "0xD7d30F434b12F7Ed9b0Ae11fF1C754745a10aD52",
-      "liquidityUsd": 495906.08,
+      "liquidityUsd": 494057.46,
       "url": "https://dexscreener.com/bsc/0xd7d30f434b12f7ed9b0ae11ff1c754745a10ad52",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:14.778Z"
+      "fetchedAt": "2026-12-23T07:31:16.365Z"
     },
     "flap-spyb": {
       "symbol": "SPYB",
       "address": "0x7138b48df7d98d7e3cc221bfe7192d0a178182d8",
-      "priceUsd": 733.38,
-      "priceUsdt": 733.3885,
+      "priceUsd": 732.7,
+      "priceUsdt": 732.7033,
       "pairAddress": "0x7aA6d92Fc369A8C1EDc631A3aAc44eFB0808ddbF",
-      "liquidityUsd": 153302.57,
+      "liquidityUsd": 153230.82,
       "url": "https://dexscreener.com/bsc/0x7aa6d92fc369a8c1edc631a3aac44efb0808ddbf",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:15.278Z"
+      "fetchedAt": "2026-12-23T07:31:16.861Z"
     },
     "flap-xaut": {
       "symbol": "XAUT",
       "address": "0x21caef8a43163eea865baee23b9c2e327696a3bf",
-      "priceUsd": 3584.91,
-      "priceUsdt": 3584.9199,
+      "priceUsd": 3588.61,
+      "priceUsdt": 3588.6145,
       "pairAddress": "0x83A0A8A723262651Ae9C54BBbA929F167443bC59",
-      "liquidityUsd": 1181616.78,
+      "liquidityUsd": 1202162.45,
       "url": "https://dexscreener.com/bsc/0x83a0a8a723262651ae9c54bbba929f167443bc59",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:15.777Z"
+      "fetchedAt": "2026-12-23T07:31:17.418Z"
     },
     "flap-qqqb": {
       "symbol": "QQQB",
       "address": "0x205812cdbed920aff76c6580abd681a46d11efc7",
-      "priceUsd": 674.3,
-      "priceUsdt": 674.3059,
+      "priceUsd": 671.44,
+      "priceUsdt": 671.4444,
       "pairAddress": "0x7C84F9943Ec82cf2233c97A7Ee417f18bD2eC295",
-      "liquidityUsd": 702751.9,
+      "liquidityUsd": 700507.9,
       "url": "https://dexscreener.com/bsc/0x7c84f9943ec82cf2233c97a7ee417f18bd2ec295",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:16.275Z"
+      "fetchedAt": "2026-12-23T07:31:17.826Z"
     },
     "flap-nvdab": {
       "symbol": "NVDAB",
       "address": "0x02fca66c1d1afb4e2a7884261eb00f63598a7436",
-      "priceUsd": 135.093,
-      "priceUsdt": 135.09326,
-      "pairAddress": "0x720117A6D678ef37cf9792df051da87f5809d117",
-      "liquidityUsd": 1053035.98,
-      "url": "https://dexscreener.com/bsc/0x720117a6d678ef37cf9792df051da87f5809d117",
+      "priceUsd": 135.067,
+      "priceUsdt": 135.06734,
+      "pairAddress": "0x8FB4243b553aC29BA088aCf00B9B7dA24bD6690C",
+      "liquidityUsd": 1025714.03,
+      "url": "https://dexscreener.com/bsc/0x8fb4243b553ac29ba088acf00b9b7da24bd6690c",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:16.776Z"
+      "fetchedAt": "2026-12-23T07:31:18.330Z"
     },
     "flap-aaplb": {
       "symbol": "AAPLB",
       "address": "0x431a3bee82e2ca41e49895cbece5bb0f76a89b7a",
-      "priceUsd": 344.98,
-      "priceUsdt": 344.9849,
+      "priceUsd": 342.83,
+      "priceUsdt": 342.8326,
       "pairAddress": "0x755f5baA43f692550AA46Be662240eEb99Ae7502",
-      "liquidityUsd": 250967.24,
+      "liquidityUsd": 224039.77,
       "url": "https://dexscreener.com/bsc/0x755f5baa43f692550aa46be662240eeb99ae7502",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:17.309Z"
+      "fetchedAt": "2026-12-23T07:31:18.914Z"
     },
     "flap-tslab": {
       "symbol": "TSLAB",
       "address": "0x5b1910eaad6450e50f816082aa078c41f10c292f",
-      "priceUsd": 387.67,
-      "priceUsdt": 387.6735,
+      "priceUsd": 389.9,
+      "priceUsdt": 389.9031,
       "pairAddress": "0xB0f5E5400E8F0F7C242F2b7740C004f020579c41",
-      "liquidityUsd": 2060818.45,
+      "liquidityUsd": 2065505.08,
       "url": "https://dexscreener.com/bsc/0xb0f5e5400e8f0f7c242f2b7740c004f020579c41",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:17.779Z"
+      "fetchedAt": "2026-12-23T07:31:19.442Z"
     },
     "flap-msftb": {
       "symbol": "MSFTB",
@@ -100,18 +100,18 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:18.282Z"
+      "fetchedAt": "2026-12-23T07:31:19.949Z"
     },
     "flap-googlb": {
       "symbol": "GOOGLB",
       "address": "0x3f53de71c126bdabae20f9cd64848d317f6c3238",
-      "priceUsd": 289.99,
-      "priceUsdt": 289.9925,
+      "priceUsd": 291.45,
+      "priceUsdt": 291.4577,
       "pairAddress": "0x89001D846f7CA36EE089F73eEFC25657E1798144",
-      "liquidityUsd": 733515.18,
+      "liquidityUsd": 737312.97,
       "url": "https://dexscreener.com/bsc/0x89001d846f7ca36ee089f73eefc25657e1798144",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:18.816Z"
+      "fetchedAt": "2026-12-23T07:31:20.399Z"
     },
     "flap-hoodb": {
       "symbol": "HOODB",
@@ -119,18 +119,18 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:19.254Z"
+      "fetchedAt": "2026-12-23T07:31:20.903Z"
     },
     "flap-babab": {
       "symbol": "BABAB",
       "address": "0x4ef9d3062c7f6eba4aae4990c5036598c6eff4ec",
-      "priceUsd": 83.36,
-      "priceUsdt": 83.361,
+      "priceUsd": 85.88,
+      "priceUsdt": 85.8884,
       "pairAddress": "0xfD95CB1391999006Eb91797a7c62acFe88b20292",
-      "liquidityUsd": 2356730.34,
+      "liquidityUsd": 2413772.57,
       "url": "https://dexscreener.com/bsc/0xfd95cb1391999006eb91797a7c62acfe88b20292",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:19.781Z"
+      "fetchedAt": "2026-12-23T07:31:21.425Z"
     },
     "flap-gmeb": {
       "symbol": "GMEB",
@@ -138,7 +138,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:20.302Z"
+      "fetchedAt": "2026-12-23T07:31:21.889Z"
     },
     "flap-nflxb": {
       "symbol": "NFLXB",
@@ -146,18 +146,18 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:20.817Z"
+      "fetchedAt": "2026-12-23T07:31:22.400Z"
     },
     "flap-mstrb": {
       "symbol": "MSTRB",
       "address": "0xe87afb3076aeb0f9b14e368de8145ae6a2826a14",
-      "priceUsd": 57.89,
-      "priceUsdt": 57.8903,
+      "priceUsd": 62.51,
+      "priceUsdt": 62.5132,
       "pairAddress": "0x692081209619735f25700557078aB084d3E5D007",
-      "liquidityUsd": 153504.14,
+      "liquidityUsd": 163012.39,
       "url": "https://dexscreener.com/bsc/0x692081209619735f25700557078ab084d3e5d007",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:21.318Z"
+      "fetchedAt": "2026-12-23T07:31:22.830Z"
     },
     "flap-djtb": {
       "symbol": "DJTB",
@@ -165,7 +165,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:21.809Z"
+      "fetchedAt": "2026-12-23T07:31:23.443Z"
     },
     "flap-soxsb": {
       "symbol": "SOXSB",
@@ -173,18 +173,18 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:22.287Z"
+      "fetchedAt": "2026-12-23T07:31:23.899Z"
     },
     "flap-soxlb": {
       "symbol": "SOXLB",
       "address": "0xd97d097a89113fa59b76c572e5b2eb647e8eefaf",
-      "priceUsd": 39.71,
-      "priceUsdt": 39.7123,
+      "priceUsd": 37.85,
+      "priceUsdt": 37.8521,
       "pairAddress": "0x3d7D950377eca7b4Af7233716Ff17dEF00ab2045",
-      "liquidityUsd": 373866.92,
+      "liquidityUsd": 373319.99,
       "url": "https://dexscreener.com/bsc/0x3d7d950377eca7b4af7233716ff17def00ab2045",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:22.786Z"
+      "fetchedAt": "2026-12-23T07:31:24.368Z"
     },
     "flap-mrnab": {
       "symbol": "MRNAB",
@@ -192,7 +192,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:23.284Z"
+      "fetchedAt": "2026-12-23T07:31:24.908Z"
     },
     "flap-flncb": {
       "symbol": "FLNCB",
@@ -200,29 +200,29 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:23.787Z"
+      "fetchedAt": "2026-12-23T07:31:25.401Z"
     },
     "flap-fxion": {
       "symbol": "FXIon",
       "address": "0x9b8e987e6fec8cf1380c4dca7071e2c7853aeea1",
-      "priceUsd": 31.53,
-      "priceUsdt": 31.5353,
+      "priceUsd": 32.067,
+      "priceUsdt": 32.06722,
       "pairAddress": "0x8768C8969e177575e37435B8295aFa2DFB231C86",
-      "liquidityUsd": 525515.03,
+      "liquidityUsd": 558695.66,
       "url": "https://dexscreener.com/bsc/0x8768c8969e177575e37435b8295afa2dfb231c86",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:24.287Z"
+      "fetchedAt": "2026-12-23T07:31:25.912Z"
     },
     "flap-bmnrb": {
       "symbol": "BMNRB",
       "address": "0x3548da95a9effe481e8604664d75e95821e557f5",
-      "priceUsd": 12.51,
-      "priceUsdt": 12.5199,
+      "priceUsd": 12.88,
+      "priceUsdt": 12.8872,
       "pairAddress": "0x52a427Db0B2D9154A5f4AD09D22f3792F754b6fc",
-      "liquidityUsd": 102209.09,
+      "liquidityUsd": 104491.27,
       "url": "https://dexscreener.com/bsc/0x52a427db0b2d9154a5f4ad09d22f3792f754b6fc",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:24.805Z"
+      "fetchedAt": "2026-12-23T07:31:26.405Z"
     },
     "flap-bilion": {
       "symbol": "BILIon",
@@ -230,18 +230,18 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:25.299Z"
+      "fetchedAt": "2026-12-23T07:31:26.912Z"
     },
     "ponsv2-aapl": {
       "symbol": "AAPL",
       "address": "0xaf3d76f1834a1d425780943c99ea8a608f8a93f9",
-      "priceUsd": 345.022,
-      "priceUsdt": 345.27197691128373,
+      "priceUsd": 342.3,
+      "priceUsdt": 342.6282378518621,
       "pairAddress": "0x8bb3514e2204E1cDF3Ac149EFEe7Ff04D91B719f",
-      "liquidityUsd": 113006.32,
+      "liquidityUsd": 117363.52,
       "url": "https://dexscreener.com/robinhood/0x8bb3514e2204e1cdf3ac149efee7ff04d91b719f",
       "route": "WETH",
-      "fetchedAt": "2026-12-22T07:42:25.763Z"
+      "fetchedAt": "2026-12-23T07:31:27.402Z"
     },
     "ponsv2-amc": {
       "symbol": "AMC",
@@ -249,7 +249,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:26.299Z"
+      "fetchedAt": "2026-12-23T07:31:27.912Z"
     },
     "ponsv2-amd": {
       "symbol": "AMD",
@@ -257,7 +257,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:26.763Z"
+      "fetchedAt": "2026-12-23T07:31:28.388Z"
     },
     "ponsv2-amzn": {
       "symbol": "AMZN",
@@ -265,7 +265,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:27.264Z"
+      "fetchedAt": "2026-12-23T07:31:28.925Z"
     },
     "ponsv2-baba": {
       "symbol": "BABA",
@@ -273,7 +273,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:27.764Z"
+      "fetchedAt": "2026-12-23T07:31:29.432Z"
     },
     "ponsv2-bb": {
       "symbol": "BB",
@@ -281,7 +281,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:28.309Z"
+      "fetchedAt": "2026-12-23T07:31:29.919Z"
     },
     "ponsv2-be": {
       "symbol": "BE",
@@ -289,7 +289,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:28.766Z"
+      "fetchedAt": "2026-12-23T07:31:30.392Z"
     },
     "ponsv2-bull": {
       "symbol": "BULL",
@@ -297,18 +297,18 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:29.266Z"
+      "fetchedAt": "2026-12-23T07:31:30.917Z"
     },
     "ponsv2-coin": {
       "symbol": "COIN",
       "address": "0x6330d8c3178a418788df01a47479c0ce7ccf450b",
-      "priceUsd": 95.78,
-      "priceUsdt": 95.84939496195246,
+      "priceUsd": 98.15,
+      "priceUsdt": 98.2441178649146,
       "pairAddress": "0x6707aeAc7D0e519B083219d27BB427364363183A",
-      "liquidityUsd": 687908.59,
+      "liquidityUsd": 708012.07,
       "url": "https://dexscreener.com/robinhood/0x6707aeac7d0e519b083219d27bb427364363183a",
       "route": "WETH",
-      "fetchedAt": "2026-12-22T07:42:29.795Z"
+      "fetchedAt": "2026-12-23T07:31:31.390Z"
     },
     "ponsv2-cost": {
       "symbol": "COST",
@@ -316,7 +316,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:30.268Z"
+      "fetchedAt": "2026-12-23T07:31:31.914Z"
     },
     "ponsv2-crcl": {
       "symbol": "CRCL",
@@ -324,7 +324,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:30.770Z"
+      "fetchedAt": "2026-12-23T07:31:32.410Z"
     },
     "ponsv2-dell": {
       "symbol": "DELL",
@@ -332,7 +332,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:31.267Z"
+      "fetchedAt": "2026-12-23T07:31:32.893Z"
     },
     "ponsv2-djt": {
       "symbol": "DJT",
@@ -340,7 +340,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:31.797Z"
+      "fetchedAt": "2026-12-23T07:31:33.409Z"
     },
     "ponsv2-f": {
       "symbol": "F",
@@ -348,7 +348,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:32.269Z"
+      "fetchedAt": "2026-12-23T07:31:33.923Z"
     },
     "ponsv2-fig": {
       "symbol": "FIG",
@@ -356,7 +356,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:32.769Z"
+      "fetchedAt": "2026-12-23T07:31:34.392Z"
     },
     "ponsv2-gld": {
       "symbol": "GLD",
@@ -364,7 +364,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:33.271Z"
+      "fetchedAt": "2026-12-23T07:31:34.910Z"
     },
     "ponsv2-gme": {
       "symbol": "GME",
@@ -372,7 +372,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:33.770Z"
+      "fetchedAt": "2026-12-23T07:31:35.417Z"
     },
     "ponsv2-googl": {
       "symbol": "GOOGL",
@@ -380,18 +380,18 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:34.268Z"
+      "fetchedAt": "2026-12-23T07:31:35.834Z"
     },
     "ponsv2-hims": {
       "symbol": "HIMS",
       "address": "0xccee82fe024c36fa15e1005ede3e9e4787e23d09",
-      "priceUsd": 13.25,
-      "priceUsdt": 13.259599950364063,
+      "priceUsd": 13.093,
+      "priceUsdt": 13.105555121806692,
       "pairAddress": "0xd10E6245961D697d975963682ECe9979E9917fBC",
-      "liquidityUsd": 462532.31,
+      "liquidityUsd": 462684.44,
       "url": "https://dexscreener.com/robinhood/0xd10e6245961d697d975963682ece9979e9917fbc",
       "route": "WETH",
-      "fetchedAt": "2026-12-22T07:42:34.831Z"
+      "fetchedAt": "2026-12-23T07:31:36.419Z"
     },
     "ponsv2-ibm": {
       "symbol": "IBM",
@@ -399,7 +399,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:35.269Z"
+      "fetchedAt": "2026-12-23T07:31:36.896Z"
     },
     "ponsv2-inda": {
       "symbol": "INDA",
@@ -407,7 +407,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:35.769Z"
+      "fetchedAt": "2026-12-23T07:31:37.391Z"
     },
     "ponsv2-jnj": {
       "symbol": "JNJ",
@@ -415,7 +415,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:36.271Z"
+      "fetchedAt": "2026-12-23T07:31:37.892Z"
     },
     "ponsv2-lly": {
       "symbol": "LLY",
@@ -423,7 +423,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:36.816Z"
+      "fetchedAt": "2026-12-23T07:31:38.393Z"
     },
     "ponsv2-lulu": {
       "symbol": "LULU",
@@ -431,18 +431,18 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:37.330Z"
+      "fetchedAt": "2026-12-23T07:31:38.897Z"
     },
     "ponsv2-meta": {
       "symbol": "META",
       "address": "0xc0d6457c16cc70d6790dd43521c899c87ce02f35",
-      "priceUsd": 727.46,
-      "priceUsdt": 727.9870626333466,
+      "priceUsd": 731.44,
+      "priceUsdt": 732.141391453012,
       "pairAddress": "0xa4BdB396a69617eb7F70E2cc1EF526f7340b1B0d",
-      "liquidityUsd": 127634.92,
+      "liquidityUsd": 132543.5,
       "url": "https://dexscreener.com/robinhood/0xa4bdb396a69617eb7f70e2cc1ef526f7340b1b0d",
       "route": "WETH",
-      "fetchedAt": "2026-12-22T07:42:37.773Z"
+      "fetchedAt": "2026-12-23T07:31:39.398Z"
     },
     "ponsv2-mrna": {
       "symbol": "MRNA",
@@ -450,7 +450,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:38.275Z"
+      "fetchedAt": "2026-12-23T07:31:39.933Z"
     },
     "ponsv2-mrvl": {
       "symbol": "MRVL",
@@ -458,7 +458,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:38.775Z"
+      "fetchedAt": "2026-12-23T07:31:40.411Z"
     },
     "ponsv2-msft": {
       "symbol": "MSFT",
@@ -466,18 +466,18 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:39.300Z"
+      "fetchedAt": "2026-12-23T07:31:40.840Z"
     },
     "ponsv2-mstr": {
       "symbol": "MSTR",
       "address": "0xec262a75e413fafd0df80480274532c79d42da09",
-      "priceUsd": 57.66,
-      "priceUsdt": 57.70177608588617,
+      "priceUsd": 62.33,
+      "priceUsdt": 62.38976939908432,
       "pairAddress": "0x70504a6FafdbfB75fE971FAA4dD716e79aC5624c",
-      "liquidityUsd": 473715.33,
+      "liquidityUsd": 525124.18,
       "url": "https://dexscreener.com/robinhood/0x70504a6fafdbfb75fe971faa4dd716e79ac5624c",
       "route": "WETH",
-      "fetchedAt": "2026-12-22T07:42:39.778Z"
+      "fetchedAt": "2026-12-23T07:31:41.394Z"
     },
     "ponsv2-mu": {
       "symbol": "MU",
@@ -485,18 +485,18 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:40.277Z"
+      "fetchedAt": "2026-12-23T07:31:41.837Z"
     },
     "ponsv2-nvda": {
       "symbol": "NVDA",
       "address": "0xd0601ce157db5bdc3162bbac2a2c8af5320d9eec",
-      "priceUsd": 134.85,
-      "priceUsdt": 134.9477021363467,
+      "priceUsd": 135.22,
+      "priceUsdt": 135.34966497904992,
       "pairAddress": "0x62AB521f71431f78ac374CdbadC6cda3c8916b6C",
-      "liquidityUsd": 1342465.26,
+      "liquidityUsd": 1386954.9,
       "url": "https://dexscreener.com/robinhood/0x62ab521f71431f78ac374cdbadc6cda3c8916b6c",
       "route": "WETH",
-      "fetchedAt": "2026-12-22T07:42:40.811Z"
+      "fetchedAt": "2026-12-23T07:31:42.396Z"
     },
     "ponsv2-nflx": {
       "symbol": "NFLX",
@@ -504,7 +504,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:41.331Z"
+      "fetchedAt": "2026-12-23T07:31:42.928Z"
     },
     "ponsv2-nu": {
       "symbol": "NU",
@@ -512,7 +512,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:41.781Z"
+      "fetchedAt": "2026-12-23T07:31:43.419Z"
     },
     "ponsv2-pfe": {
       "symbol": "PFE",
@@ -520,7 +520,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:42.282Z"
+      "fetchedAt": "2026-12-23T07:31:43.931Z"
     },
     "ponsv2-pltr": {
       "symbol": "PLTR",
@@ -528,18 +528,18 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:42.779Z"
+      "fetchedAt": "2026-12-23T07:31:44.398Z"
     },
     "ponsv2-qqq": {
       "symbol": "QQQ",
       "address": "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68",
-      "priceUsd": 674.79,
-      "priceUsdt": 675.2789019249936,
+      "priceUsd": 670.039,
+      "priceUsdt": 670.681512889348,
       "pairAddress": "0xA40D00a55d43bA2d188039DCF88bD68f4F133E78",
-      "liquidityUsd": 158648.11,
+      "liquidityUsd": 164383.06,
       "url": "https://dexscreener.com/robinhood/0xa40d00a55d43ba2d188039dcf88bd68f4f133e78",
       "route": "WETH",
-      "fetchedAt": "2026-12-22T07:42:43.281Z"
+      "fetchedAt": "2026-12-23T07:31:44.908Z"
     },
     "ponsv2-rblx": {
       "symbol": "RBLX",
@@ -547,7 +547,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:43.780Z"
+      "fetchedAt": "2026-12-23T07:31:45.490Z"
     },
     "ponsv2-rddt": {
       "symbol": "RDDT",
@@ -555,7 +555,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:44.280Z"
+      "fetchedAt": "2026-12-23T07:31:45.910Z"
     },
     "ponsv2-rivn": {
       "symbol": "RIVN",
@@ -563,7 +563,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:44.779Z"
+      "fetchedAt": "2026-12-23T07:31:46.398Z"
     },
     "ponsv2-sgov": {
       "symbol": "SGOV",
@@ -571,7 +571,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:45.305Z"
+      "fetchedAt": "2026-12-23T07:31:46.932Z"
     },
     "ponsv2-shop": {
       "symbol": "SHOP",
@@ -579,7 +579,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:45.822Z"
+      "fetchedAt": "2026-12-23T07:31:47.396Z"
     },
     "ponsv2-skhy": {
       "symbol": "SKHY",
@@ -587,7 +587,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:46.279Z"
+      "fetchedAt": "2026-12-23T07:31:47.909Z"
     },
     "ponsv2-slv": {
       "symbol": "SLV",
@@ -595,7 +595,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:46.779Z"
+      "fetchedAt": "2026-12-23T07:31:48.400Z"
     },
     "ponsv2-snap": {
       "symbol": "SNAP",
@@ -603,7 +603,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:47.278Z"
+      "fetchedAt": "2026-12-23T07:31:48.899Z"
     },
     "ponsv2-sndk": {
       "symbol": "SNDK",
@@ -611,29 +611,29 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:47.779Z"
+      "fetchedAt": "2026-12-23T07:31:49.413Z"
     },
     "ponsv2-spcx": {
       "symbol": "SPCX",
       "address": "0x4a0e65a3eccec6dbe60ae065f2e7bb85fae35eea",
-      "priceUsd": 152.03,
-      "priceUsdt": 152.140149468215,
+      "priceUsd": 152.17,
+      "priceUsdt": 152.31591865006675,
       "pairAddress": "0xC3c9F0171490Ef0F4536fe493F3b0EbB5ee0CB5e",
-      "liquidityUsd": 311672.32,
+      "liquidityUsd": 327727.04,
       "url": "https://dexscreener.com/robinhood/0xc3c9f0171490ef0f4536fe493f3b0ebb5ee0cb5e",
       "route": "WETH",
-      "fetchedAt": "2026-12-22T07:42:48.303Z"
+      "fetchedAt": "2026-12-23T07:31:49.871Z"
     },
     "ponsv2-spy": {
       "symbol": "SPY",
       "address": "0x117cc2133c37b721f49de2a7a74833232b3b4c0c",
-      "priceUsd": 732.43,
-      "priceUsdt": 732.9606635203887,
+      "priceUsd": 731.63,
+      "priceUsdt": 732.3315736475544,
       "pairAddress": "0xDDCBBa3666f578E3F09516f21Ff85BFee859AB5e",
-      "liquidityUsd": 348428.82,
+      "liquidityUsd": 361610.72,
       "url": "https://dexscreener.com/robinhood/0xddcbba3666f578e3f09516f21ff85bfee859ab5e",
       "route": "WETH",
-      "fetchedAt": "2026-12-22T07:42:48.963Z"
+      "fetchedAt": "2026-12-23T07:31:50.398Z"
     },
     "ponsv2-tsla": {
       "symbol": "TSLA",
@@ -641,7 +641,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:49.305Z"
+      "fetchedAt": "2026-12-23T07:31:50.919Z"
     },
     "ponsv2-tsm": {
       "symbol": "TSM",
@@ -649,7 +649,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:49.819Z"
+      "fetchedAt": "2026-12-23T07:31:51.405Z"
     },
     "ponsv2-ttwo": {
       "symbol": "TTWO",
@@ -657,7 +657,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:50.308Z"
+      "fetchedAt": "2026-12-23T07:31:51.920Z"
     },
     "ponsv2-ups": {
       "symbol": "UPS",
@@ -665,7 +665,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:50.780Z"
+      "fetchedAt": "2026-12-23T07:31:52.395Z"
     },
     "ponsv2-uso": {
       "symbol": "USO",
@@ -673,7 +673,7 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:51.331Z"
+      "fetchedAt": "2026-12-23T07:31:52.906Z"
     },
     "ponsv2-wyfi": {
       "symbol": "WYFI",
@@ -681,37 +681,37 @@
       "priceUsd": null,
       "priceUsdt": null,
       "reason": "no-priced-route-pool",
-      "fetchedAt": "2026-12-22T07:42:51.782Z"
+      "fetchedAt": "2026-12-23T07:31:53.335Z"
     },
     "fourmeme-bnc4": {
       "symbol": "BNC4",
       "address": "0x7c8d5502b544ddaf8852fc46d1174e34876d545c",
-      "priceUsd": 2.4301393044000004,
-      "priceUsdt": 2.4319,
+      "priceUsd": 2.8860325295999996,
+      "priceUsdt": 2.8888,
       "pairAddress": "0xbec6906a984f4695aca0f15bafa7de5eb45b54ab",
-      "liquidityUsd": 439884.42,
+      "liquidityUsd": 516945.39,
       "url": "https://dexscreener.com/bsc/0xbec6906a984f4695aca0f15bafa7de5eb45b54ab",
       "route": "USDT",
-      "fetchedAt": "2026-12-22T07:42:52.330Z"
+      "fetchedAt": "2026-12-23T07:31:53.924Z"
     }
   },
   "nativePricesUsd": {
-    "ETH": 1453.43,
-    "BNB": 438.59,
-    "SOL": 56.97,
-    "HYPE": 63.8,
-    "ASTER": 0.390403,
-    "MYX": 0.02540304
+    "ETH": 1526.06,
+    "BNB": 450.67,
+    "SOL": 58.92,
+    "HYPE": 66.8,
+    "ASTER": 0.399495,
+    "MYX": 0.02629787
   },
   "nativeSource": "https://api.coingecko.com/api/v3/simple/price?ids=tether,ethereum,binancecoin,solana,hyperliquid,aster-2,myx-finance&vs_currencies=usd&include_last_updated_at=true",
   "nativePriceProvider": "CoinGecko",
   "nativePriceTimestamps": {
-    "USDT": 1797925307,
-    "ETH": 1797925319,
-    "BNB": 1797925307,
-    "SOL": 1797925319,
-    "HYPE": 1797925307,
-    "ASTER": 1797925319,
-    "MYX": 1797925319
+    "USDT": 1798011050,
+    "ETH": 1798011070,
+    "BNB": 1798011050,
+    "SOL": 1798011050,
+    "HYPE": 1798011070,
+    "ASTER": 1798011050,
+    "MYX": 1798011070
   }
 }
