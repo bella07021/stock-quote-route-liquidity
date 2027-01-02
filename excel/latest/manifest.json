@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T08:40:40.397Z",
+  "updatedAt": "2027-01-02T07:59:41.522Z",
   "files": {
     "flap": {
       "filename": "Flap_BSC_RWA币股_控筹模型.xlsx",
       "path": "excel/latest/Flap_BSC_RWA币股_控筹模型.xlsx",
-      "sha256": "ac1b9b1a7269f0b15eca01afbbf1b98bb56b2d874d3737ab40e8f5d8c689f54f",
-      "bytes": 25622
+      "sha256": "c6a7d7996c3f0a8f28e9c6319f0614ca5c7607677d9da95588f7cbcd01ec1898",
+      "bytes": 25617
     },
     "flap-myx": {
       "filename": "Flap_MYX_控筹模型.xlsx",
       "path": "excel/latest/Flap_MYX_控筹模型.xlsx",
-      "sha256": "08eb049ad9f796f3ffaef69734853e2663d2f59909f1e083455e1a22c98f62f5",
-      "bytes": 22527
+      "sha256": "32bd1d64a48da843c9cee627941eb9065fef9e6762b54fc8f6605c8ec1bc0ef3",
+      "bytes": 22528
     },
     "ponsv2": {
       "filename": "PonsV2_股票Quote控筹模型.xlsx",
       "path": "excel/latest/PonsV2_股票Quote控筹模型.xlsx",
-      "sha256": "8a18d6bf8d85243f31f8d4583d98703418a35dacd8bbe4bc0e34bb7f740d108f",
-      "bytes": 30370
+      "sha256": "494e570505a93bf8e23db7d955784f8eea5c4f6b7979fe2b4166e495bce3a591",
+      "bytes": 30364
     },
     "base": {
       "filename": "发射平台模型_全曲线_PonsV2.xlsx",
       "path": "excel/latest/发射平台模型_全曲线_PonsV2.xlsx",
-      "sha256": "c4e62cbe6dd90b547cdf098a36049a27d8588b9b7710dded9eab2968e3e10882",
-      "bytes": 25611
+      "sha256": "35ddabc35afab24db3a8eb58e43931317d72edb578fed5687977eb37c3b02eea",
+      "bytes": 25605
     },
     "four-stock": {
       "filename": "FourMeme_4Stock_BNC4_控筹模型.xlsx",
       "path": "excel/latest/FourMeme_4Stock_BNC4_控筹模型.xlsx",
-      "sha256": "c75ff21c3a2cadde1f037685d8464df91c98732403a3c26ef0a07d0b71f3593a",
-      "bytes": 22560
+      "sha256": "d85bb398a9bbf57e4f9520e62f80093215ece32557c5bc44c1069d4f271c1d63",
+      "bytes": 22559
     }
   }
 }
